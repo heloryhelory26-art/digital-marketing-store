@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Paiement — Digital Maketing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+<div class="brand">Digital <span class="brand-accent">Maketing</span></div>
+<div class="nav-actions">
+<a href="index.html" class="link">Accueil</a>
+<a href="cart.html" class="link">Panier</a>
+</div>
+</header>
+
+
+<main class="container">
+<h2 id="payTitle">Paiement</h2>
+<div class="card">
+<p id="payInfo">Choisissez un mode de paiement. Vous devez être connecté pour finaliser.</p>
+
+
+<form id="payForm">
+<label class="muted">Mode de paiement</label>
+<div class="pay-options">
+<label><input type="radio" name="pay" value="mtn"> MTN Money</label>
+<label><input type="radio" name="pay" value="moov"> Moov Money</label>
+<label><input type="radio" name="pay" value="orange"> Orange Money</label>
+<label><input type="radio" name="pay" value="paypal"> PayPal</label>
+</div>
+
+
+<div id="mobileFields" style="display:none">
+<label>Numéro mobile <input type="tel" id="mobileNumber" placeholder="+229XXXXXXXX" /></label>
+<label>Nom du titulaire <input type="text" id="mobileName" /></label>
+</div>
+
+
+<div id="paypalInfo" style="display:none">
+<label>PayPal Email <input type="email" id="paypalEmail" /></label>
+</div>
+
+
+<div class="form-row">
+<button type="submit" class="btn primary">Payer (simulé)</button>
+<a href="cart.html" class="btn ghost">Retour</a>
+</div>
+</form>
+
+
+</div>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>

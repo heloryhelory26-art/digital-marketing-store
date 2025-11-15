@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Inscription — Digital Maketing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+<div class="brand">Digital <span class="brand-accent">Maketing</span></div>
+<div class="nav-actions">
+<a href="index.html" class="link">Accueil</a>
+<a href="login.html" class="link">Connexion</a>
+</div>
+</header>
+
+
+<main class="auth-container">
+<form id="registerForm" class="card auth-card">
+<h2 id="regTitle">Créer un compte</h2>
+<label>Nom complet <input type="text" id="regName" required></label>
+<label>Email <input type="email" id="regEmail" required></label>
+<label>Mot de passe <input type="password" id="regPass" minlength="6" required></label>
+<div class="form-row">
+<button type="submit" class="btn primary">S'inscrire</button>
+<a href="login.html" class="btn ghost">J'ai déjà un compte</a>
+</div>
+<p class="muted">En vous inscrivant, vous acceptez les conditions (simulées).</p>
+</form>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>

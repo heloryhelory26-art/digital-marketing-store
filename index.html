@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Digital Maketing — Boutique</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+<div class="brand">Digital <span class="brand-accent">Maketing</span></div>
+<div class="nav-actions">
+<button id="langBtn" class="link">FR/EN</button>
+<a href="register.html" class="link" id="navRegister">S'inscrire</a>
+<a href="login.html" class="link" id="navLogin">Se connecter</a>
+<a href="cart.html" class="link" id="navCart">Panier (<span id="cartCount">0</span>)</a>
+</div>
+</header>
+
+
+<main class="container">
+<section class="hero">
+<div>
+<h1 id="heroTitle">Vendez mieux avec Digital Maketing</h1>
+<p id="heroSub">Produits numériques & physiques, paquets marketing, services design.</p>
+<div class="cta-row">
+<a href="#catalog" class="btn" id="ctaShop">Voir la boutique</a>
+<a href="contact.html" class="btn ghost" id="ctaContact">Contact</a>
+</div>
+</div>
+<div class="hero-card">
+<h3 id="heroCardTitle">Offre spéciale</h3>
+<p id="heroCardText">-10% sur le premier achat — inscription requise.</p>
+</div>
+</section>
+
+
+<section id="catalog">
+<h2 id="catalogTitle">Catalogue</h2>
+<div class="grid" id="productGrid"></div>
+</section>
+</main>
+
+
+<footer class="footer">
+<div>© <span id="year"></span> Digital Maketing</div>
+<div class="small muted" id="footerText">Prototype bilingue • Paiements simulés</div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
